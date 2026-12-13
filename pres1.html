@@ -536,10 +536,10 @@
 
 <p>Le schéma simplifié utilisé dans la séance peut être représenté ainsi :</p>
 
-<pre><code>Album(id_album, titre, annee, dispo)
+<pre><code>Album(<span style="text-decoration: underline;">id_album</span>, titre, annee, dispo)
 Client(<span style="text-decoration: underline;">id_client</span>, nom, prenom, email)
 Emprunt(#id_client, #id_album, jour)
-Artiste(id_artiste, nom, prenom)
+Artiste(<span style="text-decoration: underline;">id_artiste </span>, nom, prenom)
 Artiste_de(#id_artiste, #id_album)
 </code></pre>
 
