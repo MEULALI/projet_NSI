@@ -387,13 +387,13 @@
       <td>1</td>
       <td>S1</td>
       <td>Découverte du modèle relationnel et du schéma de la base du disquaire.</td>
-      <td>1 h à 2 h</td>
+      <td>1 h </td>
     </tr>
     <tr>
       <td>2</td>
       <td>S2</td>
       <td>Premières requêtes avec <code>SELECT</code> : projection et sélection de toutes les données d’une table.</td>
-      <td>1 h à 2 h</td>
+      <td>1 h </td>
     </tr>
     <tr>
       <td>3</td>
@@ -417,7 +417,7 @@
       <td>6</td>
       <td>S6</td>
       <td>Création et modification des données avec <code>CREATE TABLE</code>, <code>INSERT</code>, <code>UPDATE</code> et <code>DELETE</code>.</td>
-      <td>1 h à 2 h</td>
+      <td>1 h </td>
     </tr>
     <tr>
       <td>7</td>
@@ -537,7 +537,7 @@
 <p>Le schéma simplifié utilisé dans la séance peut être représenté ainsi :</p>
 
 <pre><code>Album(id_album, titre, annee, dispo)
-Client(id_client, nom, prenom, email)
+Client(<span style="text-decoration: underline;">id_client</span>, nom, prenom, email)
 Emprunt(#id_client, #id_album, jour)
 Artiste(id_artiste, nom, prenom)
 Artiste_de(#id_artiste, #id_album)
