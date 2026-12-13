@@ -399,13 +399,13 @@
       <td>3</td>
       <td>S3</td>
       <td>Filtrage avec <code>WHERE</code>, opérateurs logiques, recherche avec <code>LIKE</code> et tris avec <code>ORDER BY</code>.</td>
-      <td>2 h</td>
+      <td>1h</td>
     </tr>
     <tr>
       <td>4</td>
       <td>S4</td>
       <td>Utilisation de <code>DISTINCT</code>, comptage avec <code>COUNT</code> et découverte des fonctions d’agrégation.</td>
-      <td>1 h à 2 h</td>
+      <td>1 h </td>
     </tr>
     <tr>
       <td>5</td>
@@ -538,9 +538,9 @@
 
 <pre><code>Album(id_album, titre, annee, dispo)
 Client(id_client, nom, prenom, email)
-Emprunt(id_client, id_album, jour)
+Emprunt(#id_client, #id_album, jour)
 Artiste(id_artiste, nom, prenom)
-Artiste_de(id_artiste, id_album)
+Artiste_de(#id_artiste, #id_album)
 </code></pre>
 
 <p>Les clés étrangères permettent de relier les tables :</p>
